@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Devjobs – Jobs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top container">
+      <h1 class="logo">devjobs</h1>
+
+      <div class="theme-switcher" aria-hidden="true">
+        <label class="switch" aria-label="toggle theme">
+          <input type="checkbox" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Filter form MUST be in header per lecturer's note -->
+    <form class="filter-bar container" action="#" role="search" aria-label="Jobs filter form">
+      <div class="filter-left">
+        <button type="button" class="icon-button desktop-only" aria-hidden="true">
+          <!-- optional magnifier icon for desktop (SVG inline or img) -->
+          <img src="./assets/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+        </button>
+        <label class="sr-only" for="filter-by-title">Filter by title, companies, expertise</label>
+        <input id="filter-by-title" class="input-title" type="text" placeholder="Filter by title, companies, expertise..." />
+      </div>
+
+      <div class="filter-middle tablet-desktop-only">
+        <button type="button" class="icon-button" aria-hidden="true">
+          <img src="./assets/location_on_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+        </button>
+        <label class="sr-only" for="filter-by-location">Filter by location</label>
+        <input id="filter-by-location" class="input-location" type="text" placeholder="Filter by location..." />
+      </div>
+
+      <div class="filter-right tablet-desktop-only">
+        <div class="checkbox-wrap">
+          <input id="full-time-checkbox" type="checkbox" />
+          <label for="full-time-checkbox" class="checkbox-label"><strong>Full Time</strong> <span class="label-only">Only</span></label>
+        </div>
+        <button type="submit" class="search-button">Search</button>
+      </div>
+
+      <!-- Mobile compact controls -->
+      <button type="button" class="filter-button-mobile mobile-only" aria-label="Open filters">
+        <img src="./assets/filter_alt_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+      </button>
+      <button type="submit" class="search-button-mobile mobile-only" aria-label="Search">
+        <img src="./assets/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+      </button>
+    </form>
+  </header>
+
+  <main class="container main-content" id="main">
+    <!-- job-list section: use ul/li per lecturer -->
+    <section class="jobs-section" aria-label="Job listings">
+      <ul class="job-list">
+        <li class="job-card">
+          <div class="card-logo">
+            <img src="./assets/scoot.png" alt="Scoot logo">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">5h ago <span class="dot">•</span> Full Time</p>
+            <h3 class="card-title"><a href="#">Senior Software Engineer</a></h3>
+            <p class="card-company">Scoot</p>
+            <p class="card-location">United Kingdom</p>
+          </div>
+        </li>
+
+        <li class="job-card">
+          <div class="card-logo">
+            <img src="./assets/blogr.png" alt="Blogr logo">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">20h ago <span class="dot">•</span> Part Time</p>
+            <h3 class="card-title"><a href="#">Haskell and PureScript Dev</a></h3>
+            <p class="card-company">Blogr</p>
+            <p class="card-location">United States</p>
+          </div>
+        </li>
+
+        <li class="job-card">
+          <div class="card-logo">
+            <img src="./assets/vector.png" alt="Vector logo">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">1d ago <span class="dot">•</span> Part Time</p>
+            <h3 class="card-title"><a href="#">Midlevel Back End Engineer</a></h3>
+            <p class="card-company">Vector</p>
+            <p class="card-location">Russia</p>
+          </div>
+        </li>
+
+        <li class="job-card">
+          <div class="card-logo">
+            <img src="./assets/office lite.png" alt="Office Lite logo">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">2d ago <span class="dot">•</span> Full Time</p>
+            <h3 class="card-title"><a href="#">Senior Application Engineer</a></h3>
+            <p class="card-company">Office Lite</p>
+            <p class="card-location">Japan</p>
+          </div>
+        </li>
+
+        <li class="job-card">
+          <div class="card-logo">
+            <img src="./assets/pod.png" alt="Pod logo">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">2d ago <span class="dot">•</span> Part Time</p>
+            <h3 class="card-title"><a href="#">Remote DevOps Engineer</a></h3>
+            <p class="card-company">Pod</p>
+            <p class="card-location">Thailand</p>
+          </div>
+        </li>
+
+        <li class="job-card">
+          <div class="card-logo">
+            <img src="./assets/creative.png" alt="Creative logo">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">4d ago <span class="dot">•</span> Part Time</p>
+            <h3 class="card-title"><a href="#">Desktop Support Manager</a></h3>
+            <p class="card-company">Creative</p>
+            <p class="card-location">Germany</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <div class="load-more-container">
+      <button class="load-more-button">Load more</button>
+    </div>
+  </main>
+</body>
+</html>
